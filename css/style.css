@@ -108,6 +108,68 @@ header {
   margin-bottom: 10px;
 }
 
+.card-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--color-primary);
+  font-weight: bold;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.service-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.service-page h1 {
+  margin-bottom: 15px;
+  color: var(--color-primary);
+}
+
+.service-page .intro {
+  max-width: 700px;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.photo-placeholder {
+  min-height: 320px;
+  margin: 25px 0;
+  border: 2px dashed var(--color-gray);
+  border-radius: 8px;
+  background-color: var(--color-neutral-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  text-align: center;
+  padding: 20px;
+}
+
+.service-details {
+  margin: 20px 0 30px;
+  padding-left: 20px;
+}
+
+.service-details li {
+  margin: 8px 0;
+}
+
+.service-page-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.service-page-nav a {
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
 .about {
   padding: 50px 20px;
   background-color: var(--color-secondary);
