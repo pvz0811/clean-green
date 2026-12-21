@@ -39,7 +39,7 @@ header {
   height: 80px;
 }
 
-.header-text h1 {
+.header-text .brand-name {
   font-size: 2rem;
 }
 
@@ -54,6 +54,7 @@ header {
   background-color: var(--color-secondary);
 }
 
+.hero h1,
 .hero h2 {
   font-size: 1.8rem;
   margin: 10px 0;
